@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@csstools/normalize.css": "12.1.1",
-    "nuxt": "4.6.4"
+    "nuxt": "4.7.0"
   },
   "devDependencies": {
     "@commitlint/cli": "21.2.4",
@@ -32,17 +32,17 @@
     "@nuxtjs/eslint-module": "4.1.0",
     "@nuxtjs/google-fonts": "3.2.0",
     "@playwright/test": "1.65.1",
-    "@straub/eslint-config": "0.1.0",
+    "@straub/eslint-config": "0.1.1",
     "@vue/test-utils": "2.6.0",
     "eslint": "10.15.0",
     "eslint-plugin-vue": "10.12.1",
     "happy-dom": "21.0.4",
     "husky": "9.1.7",
     "is-ci": "4.1.0",
-    "lint-staged": "17.6.1",
+    "lint-staged": "17.6.2",
     "sass": "1.108.2",
-    "vitest": "5.1.1",
-    "vue": "3.5.45",
+    "vitest": "5.1.2",
+    "vue": "3.5.46",
     "yarnhook": "0.6.2"
   },
   "license": "UNLICENSED"
